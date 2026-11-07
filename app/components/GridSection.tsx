@@ -1,11 +1,5 @@
 import React from 'react';
 
-// interface ProfileGridProps {
-//   showBioInRightColumn?: boolean;
-// }
-
-// interface ProfileGridProps {}
-
 
 const ProfileGrid: React.FC = () => {
   return (
