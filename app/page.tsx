@@ -79,7 +79,7 @@ export default function Home() {
           <p className="text-base leading-relaxed">
             I'm a Software Engineer at{' '}
             <a href="https://aws.amazon.com/connect/" className="text-accent underline hover:text-accent-hover" target="_blank" rel="noopener noreferrer">AWS Connect</a>
-            {' '}and AI researcher. I've worked across AI tools for education, AI evaluation infrastructure, customer service platforms, healthcare, and autonomous drones. I want to leverage technology towards making the world a more inclusive place and provide opportunity for underserved communities.
+            {' '}and AI researcher. I've worked across AI tools for education, AI evaluation infrastructure, customer service platforms, healthcare, and autonomous drones (in pest control). I want to leverage technology towards making the world a more inclusive place and provide opportunity for underserved communities.
           </p>
           <p className="text-base leading-relaxed mt-4">
             I have ongoing research projects in{' '}
